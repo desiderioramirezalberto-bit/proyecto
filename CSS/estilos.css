@@ -1,0 +1,149 @@
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.hero{
+    height: 100vh;
+    background-image: url("../img/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-contenido{
+    background: rgba(0,0,0,.6);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.hero h1{
+    color: white;
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* SECCIONES */
+
+.seccion{
+    padding: 80px 0;
+}
+
+.seccion h2{
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.fondo-gris{
+    background-color: #ececec;
+}
+
+/* TARJETAS */
+
+.card{
+    transition: 0.4s;
+    box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card img{
+    height: 250px;
+    object-fit: cover;
+}
+
+/* FORMULARIO */
+
+form{
+    max-width: 700px;
+    margin: auto;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size: 2.5rem;
+    }
+
+    .hero p{
+        font-size: 1.2rem;
+    }
+
+}
+/* Tarjetas alineadas */
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Imágenes del mismo tamaño */
+.card-img-top{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Cuerpo de la tarjeta */
+.card-body{
+    flex-grow: 1;
+}
+
+/* Espaciado */
+.col-md-4{
+    margin-bottom: 20px;
+}
+.hero-contenido{
+    max-width: 800px;
+    padding: 20px;
+}
+
+.subtitulo{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.frase{
+    font-size: 1.3rem;
+    font-style: italic;
+    color: #f8f9fa;
+    border-left: 4px solid #0d6efd;
+    padding-left: 15px;
+    margin: 20px auto;
+    max-width: 700px;
+}

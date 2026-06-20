@@ -1,0 +1,17 @@
+.bg-menu{
+
+	background: red;
+}
+
+.main{
+	height: 100vh;
+	background-image:url(../IMG/fondooo.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+}
+.section-2{
+	height: 100vh;
+	background-color: purple;
+}

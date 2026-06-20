@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <title>Mi Portafolio</title>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Mi Portafolio</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#acerca">Acerca de mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+  <header class="hero">
+    <div class="hero-contenido">
+        <h1>ALBERTO DESIDERIO RAMIREZ</h1>
+        <p class="subtitulo">Estudiante de preparatoria</p>
+
+        <blockquote class="frase">
+            "Cada experiencia es una oportunidad para aprender, mejorar y seguir creciendo."
+        </blockquote>
+
+        <a href="#acerca" class="btn btn-primary btn-lg mt-3">
+            Conoce más sobre mí
+        </a>
+    </div>
+</header>
+    <section id="acerca" class="seccion">
+    <div class="container">
+        <h2 class="text-center mb-4">Acerca de mí</h2>
+
+        <p class="text-center fs-5">
+            Soy Alberto Desiderio Ramírez, estudiante de preparatoria con interés
+            en la tecnología, el desarrollo web y el aprendizaje continuo.
+            Me gusta participar en actividades académicas, científicas y deportivas,
+            ya que me permiten adquirir nuevos conocimientos, trabajar en equipo y
+            desarrollar habilidades que contribuyen a mi crecimiento personal y académico.
+        </p>
+    </div>
+</section>
+
+<section id="proyectos" class="seccion fondo-gris">
+    <div class="container">
+        <h2 class="text-center mb-5">Mis Proyectos</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4 d-flex">
+                <div class="card w-100">
+                    <img src="img/cu.png" class="card-img-top" alt="CUAM">
+                    <div class="card-body">
+                        <h5 class="card-title">Proyecto 1</h5>
+                        <p class="card-text">
+                            Participé en el Congreso CUAM 2025 en la rama ambiental,
+                            siendo de los pocos alumnos de preparatoria que lograron
+                            avanzar de ronda.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 d-flex">
+                <div class="card w-100">
+                    <img src="img/depo.jfif" class="card-img-top" alt="Fútbol">
+                    <div class="card-body">
+                        <h5 class="card-title">Proyecto 2</h5>
+                        <p class="card-text">
+                            Formé parte de la selección de fútbol de la preparatoria,
+                            viviendo momentos de aprendizaje, alegría y trabajo en equipo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 d-flex">
+                <div class="card w-100">
+                    <img src="img/sem.png" class="card-img-top" alt="Semana de la Ciencia">
+                    <div class="card-body">
+                        <h5 class="card-title">Proyecto 3</h5>
+                        <p class="card-text">
+                            En la Semana de la Ciencia obtuvimos el segundo lugar junto
+                            con mi equipo, una experiencia muy enriquecedora.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="contacto" class="seccion">
+        <div class="container">
+            <h2>Contacto</h2>
+
+            <form>
+                <input type="text" class="form-control mb-3" placeholder="Nombre">
+                <input type="email" class="form-control mb-3" placeholder="Correo">
+                <textarea class="form-control mb-3" rows="5" placeholder="Mensaje"></textarea>
+
+                <button class="btn btn-primary">
+                    Enviar
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Mi Portafolio</p>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
